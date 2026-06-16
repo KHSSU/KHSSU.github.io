@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio website for Zaid Shariq, a McMaster Engineering Physics graduate focused on scalable, transformative technologies.">
+    <title>Zaid Shariq | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Home">ZS</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#resume">Resume</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#courses">Courses</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-copy">
+          <h1>Zaid Shariq</h1>
+          <p class="role">Engineering Physics</p>
+          <p class="lede">
+            Eager to drive scalable, transformative technologies through analytical engineering,
+            computational modeling, software-enabled prototypes, and collaborative product research.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="./Zaid_ Shariq_Resume - PROD.pdf">Download Resume</a>
+          </div>
+        </div>
+        <div class="chip-visual" aria-label="Animated semiconductor circuit visual">
+          <canvas id="chipCanvas" width="520" height="520"></canvas>
+        </div>
+      </section>
+
+      <section id="resume" class="section resume-section">
+        <div class="section-heading">
+          <p class="eyebrow">Resume</p>
+          <h2>A snapshot of my experience and expertise</h2>
+          <a class="text-link" href="./Zaid_ Shariq_Resume - PROD.pdf">Download full resume</a>
+        </div>
+
+        <div class="resume-card">
+          <div class="resume-header">
+            <div>
+              <h3>Zaid Shariq</h3>
+              <p>Toronto, ON - <a href="mailto:zaids89342@gmail.com">zaids89342@gmail.com</a> - <a href="https://www.linkedin.com/in/zaid-shariq/" target="_blank" rel="noreferrer">LinkedIn</a> - <a href="https://github.com/KHSSU" target="_blank" rel="noreferrer">Github</a></p>
+            </div>
+          </div>
+
+          <div class="resume-grid">
+            <article>
+              <h4>Education</h4>
+              <p><strong>McMaster University</strong></p>
+              <p>Bachelor of Engineering (B.Eng.), Engineering Physics</p>
+              <p class="muted">June 2025 - Hamilton, ON</p>
+              <p class="compact">Coursework completed across statics and dynamics, thermodynamics, electromagnetism, analog and digital circuits, optics & photonics, quantum mechanics, semiconductor manufacturing, metrology, nuclear engineering, economics and software engineering.</p>
+            </article>
+
+            <article>
+              <h4>Skills</h4>
+              <p><strong>Programming languages</strong>: Python, C, C++, HTML/CSS, JavaScript</p>
+              <p><strong>Technical computing</strong>: MATLAB, Maple, FlexPDE, Git/Github</p>
+              <p><strong>Document preparation</strong>: Microsoft Office Suite, Google Suite</p>
+              <p><strong>Industry and CAD</strong>: Multisim, Zemax OpticStudio, Inventor, Synopsys RSoft, Sentarus Workbench (TCAD), GD&T</p>
+              <p><strong>Media and miscellaneous</strong>: Adobe Photoshop, Sony Vegas Pro, Figma, ArcGIS, EasyEDA, Arduino</p>
+              <p><strong>Testing equipment</strong>: Oscilloscopes, arbitrary waveform generators, multimeters</p>
+              <p><strong>Other</strong>: Verilog, VHDL</p>
+            </article>
+          </div>
+
+          <article class="timeline">
+            <h4>Work Experience</h4>
+            <div class="timeline-item">
+              <div>
+                <strong>Kinectrics</strong>
+                <span>Electrical Engineering Intern</span>
+              </div>
+              <p class="muted">September 2022 - September 2023 - Toronto, ON</p>
+              <ul>
+                <li>Assisted with technical reports and presentations, ensuring alignment with client specifications and industry standards.</li>
+                <li>Collaborated with project teams to streamline workflows, reduce backlog, and support internal and ISO audits.</li>
+                <li>Configured data acquisition systems and supported client material tests performed to IEEE standards.</li>
+                <li>Performed regression analysis on 119 datasets in Excel for dielectric dissipation and power factor research.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div>
+                <strong>Askelle</strong>
+                <span>Market Research Intern</span>
+              </div>
+              <p class="muted">July 2024 - October 2024 - Remote</p>
+              <ul>
+                <li>Conducted customer and market research that helped drive 150+ waitlist signups and informed product positioning.</li>
+                <li>Analyzed customer service platforms and competitive shifts across sales, pricing, marketing, funding, and retention strategies.</li>
+                <li>Authored a report covering TAM, SAM, and SOM to support market sizing and go-to-market decisions.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div>
+                <strong>Radar Media</strong>
+                <span>Research Assistant</span>
+              </div>
+              <p class="muted">March 2023 - June 2023 - Remote</p>
+              <ul>
+                <li>Analyzed the feasibility of a Rural Canadian News Network by identifying gaps in rural news coverage.</li>
+                <li>Conducted interviews with rural Canadians to understand news consumption habits and preferences.</li>
+                <li>Co-authored and presented a stakeholder report with findings and recommendations.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div>
+                <strong>McMaster Engineering Physics Society</strong>
+                <span>Co-President, VP Academic, VP Finance</span>
+              </div>
+              <p class="muted">June 2021 - May 2024 - Hamilton, ON</p>
+              <ul>
+                <li>Held progressive leadership roles supporting student success, events, finances, academic advocacy, and faculty coordination.</li>
+                <li>Collaborated with student organizations on industry nights, social events, and community-building initiatives.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div>
+                <strong>Additional Leadership & Technical Experience</strong>
+                <span>Student organizations and internships</span>
+              </div>
+              <p class="muted">2021 - 2023</p>
+              <ul>
+                <li>Internal Affairs Coordinator at McMaster Engineering Society and VP Communications at McMaster Cultural Connect.</li>
+                <li>Circuitry Subteam Member on the McMaster Chem-E Car Team and Special Projects Intern at STELCO.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section split-section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Engineering judgment with product and research range</h2>
+        </div>
+        <div class="body-copy">
+          <p>
+            I am a McMaster Engineering Physics graduate passionate about scalable, transformative technologies.
+            My passion lies in tackling complex technical challenges across diverse, high-impact fields.
+          </p>
+          <p>
+            I am seeking opportunities to apply analytical, technical, and collaborative skills to accelerate
+            innovation and deliver meaningful results. I am especially interested in roles where hardware,
+            software, modeling, and product thinking meet.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Core Competencies</p>
+          <h2>Technical skills and tools</h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Programming Languages</h3>
+            <p>Python, C, C++, HTML/CSS, JavaScript</p>
+          </article>
+          <article class="skill-card">
+            <h3>Technical Computing</h3>
+            <p>MATLAB, Maple, FlexPDE, Scripting, Git/Github</p>
+          </article>
+          <article class="skill-card">
+            <h3>Engineering & CAD Software</h3>
+            <p>Multisim/SPICE, Zemax OpticStudio, Inventor, Synopsys RSoft, Sentarus Workbench (TCAD), EasyEDA, Arduino, GD&T</p>
+          </article>
+          <article class="skill-card">
+            <h3>Testing Equipment</h3>
+            <p>Oscilloscopes, arbitrary waveform generators, multimeters, data acquisition systems</p>
+          </article>
+          <article class="skill-card">
+            <h3>Productivity & Creative Tools</h3>
+            <p>Microsoft Office Suite, Google Suite, Figma, ArcGIS, Adobe Photoshop, Sony Vegas Pro</p>
+          </article>
+          <article class="skill-card">
+            <h3>Professional Skills & Miscellaneous</h3>
+            <p>Verilog, VHDL, problem solving, adaptability, quantitative research, presentation skills, technical writing, time management, collaboration</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Project Database</p>
+          <h2>From idea to implementation</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Research Project</p>
+              <h3>Enhanced Graphene-DNA Origami Hybrid Biosensors</h3>
+              <p>Explored graphene and DNA origami hybrid biosensor concepts for multiplexed cancer biomarker detection, connecting nanomaterials, biosensing fundamentals, and applied engineering research.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Biosensors</li>
+              <li>Graphene</li>
+              <li>Research</li>
+              <li>Biomarkers</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Photonics Project</p>
+              <h3>Fiber Optic Waveguide for LiDAR Systems</h3>
+              <p>Designed and optimized a bent fiber-optic waveguide in RSoft FemSIM as a solid-state alternative to the rotating mirror mechanisms used in commercial LiDAR systems.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Photonics</li>
+              <li>LiDAR</li>
+              <li>RSoft FemSim</li>
+              <li>Semiconductor Lasers</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Capstone Project</p>
+              <h3>GoBasket - Smart Grocery Basket</h3>
+              <p>Designed and built a portable smart shopping basket integrating Bluetooth barcode scanning, weighing, touchscreen UI, and RFID payment to streamline retail checkout.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Tkinter</li>
+              <li>Raspberry Pi</li>
+              <li>Arduino</li>
+              <li>RFID</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Controls Project</p>
+              <h3>PID Control of Thermoelectric Cooler</h3>
+              <p>Applied feedback control principles to regulate a thermoelectric cooling system, connecting thermal systems, signals, electronics, and control tuning.</p>
+            </div>
+            <ul class="tag-list">
+              <li>PID</li>
+              <li>Controls</li>
+              <li>Embedded Electronics</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Embedded & Digital Systems</p>
+              <h3>Sequential Logic Design: Digital Number Display</h3>
+              <p>Designed and implemented a digital number display using sequential logic principles, connecting circuit design, timing behavior, and digital system implementation.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Digital Logic</li>
+              <li>Digital Circuits</li>
+              <li>Sequential Design</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Embedded Systems</p>
+              <h3>Ultrasonic Range Finder</h3>
+              <p>Built an ultrasonic range finder using sensing and circuit implementation concepts to measure distance and translate sensor signals into usable measurements.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Ultrasonic Sensing</li>
+              <li>Non-Linear Circuits</li>
+              <li>Measurement</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Simulation Project</p>
+              <h3>Optimization of Material Properties in Casting Process</h3>
+              <p>Mathematically modeled material properties for a hypothetical casting metal using FlexPDE, then scripted simulations to determine optimal casting time before quenching to improve material strength.</p>
+            </div>
+            <ul class="tag-list">
+              <li>FlexPDE</li>
+              <li>Python</li>
+              <li>Finite Element</li>
+              <li>Materials</li>
+              <li>Scripting</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Numerical Methods</p>
+              <h3>RLC Circuit Transient Analysis Numerical Study</h3>
+              <p>Compared Forward Euler, Midpoint Method, and Trapezoidal Rule simulations for RLC circuit transient analysis, evaluating stability, accuracy, and computational efficiency under varied inputs.</p>
+            </div>
+            <ul class="tag-list">
+              <li>RLC Circuits</li>
+              <li>Numerical Methods</li>
+              <li>Simulation</li>
+              <li>MATLAB</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Technical Report</p>
+              <h3>Nanomaterial Approaches in Cardiovascular Engineering</h3>
+              <p>Authored a report on nanomaterial and nanomedicine approaches in cardiovascular engineering, focusing on promising applications, research limitations, and future avenues for investigation.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Nanomedicine</li>
+              <li>Cardiovascular</li>
+              <li>Biomedical Engineering</li>
+              <li>Research</li>
+              <li>Technical Writing</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Mechanical Design</p>
+              <h3>Forefinger-Thumb Prosthetic Design</h3>
+              <p>Designed and prototyped a 3D-printed prosthetic gripping mechanism with a custom gear train, achieving synchronized opposing motion between finger and thumb joints through CAD modeling, simulation, and physical testing.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Autodesk Inventor</li>
+              <li>Mechanical Design</li>
+              <li>3D Printing</li>
+              <li>Gear Train Design</li>
+              <li>GD&T</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Systems Engineering</p>
+              <h3>CubeSat Mission Design </h3>
+              <p>Developed a conceptual CubeSat mission for real-time parking surveillance, defining mission requirements, orbital operations, subsystem architecture, and end-to-end data flow using systems engineering principles.</p>
+            </div>
+            <ul class="tag-list">
+              <li>CubeSat</li>
+              <li>Systems Engineering</li>
+              <li>Orbital Analysis</li>
+              <li>Mission Design</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Semiconductor Simulation</p>
+              <h3>TCAD Simulation of Silicon Solar Cell</h3>
+              <p>Designed and simulated a full 3D silicon solar cell in Sentaurus TCAD, analyzing carrier transport, optical generation, and recombination mechanisms to evaluate device efficiency and performance limitations.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Sentaurus TCAD</li>
+              <li>Solar Cells</li>
+              <li>Device Physics</li>
+              <li>Semiconductor Modeling</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Semiconductor Fabrication</p>
+              <h3>PERL Solar Cell Fabrication & Characterization</h3>
+              <p>Fabricated and characterized a PERL silicon solar cell through photolithography, doping, etching, and metallization processes, evaluating electrical performance under standard illumination conditions.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Cleanroom Fabrication</li>
+              <li>Photolithography</li>
+              <li>Solar Cells</li>
+              <li>Device Characterization</li>
+            </ul>
+          </article>
+
+           <article class="project-card">
+            <div>
+              <p class="project-kicker">Energy Storage Research</p>
+              <h3>Graphene Nanomaterials for Advanced Lithium-Ion Batteries</h3>
+              <p>Investigated graphene-silica 3D nanoparticle coatings for lithium-ion batteries, analyzing synthesis methods and the electrochemical mechanisms that improve charging speed, energy density, and cycle life.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Graphene Nanomaterials</li>
+              <li>Lithium-Ion Batteries</li>
+              <li>Energy Storage</li>
+              <li>Materials Research</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Emerging Computing Technologies</p>
+              <h3>Neuromorphic Computing Chips: Architecture, Fabrication & Applications</h3>
+              <p> Explored the design, manufacturing, and CMOS compatibility of neuromorphic computing chips, examining brain-inspired architectures, fabrication methods, real-world applications, current challenges, and future developments in energy-efficient AI hardware.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Neuromorphic Computing</li>
+              <li>Semiconductor Manufacturing</li>
+              <li>CMOS Technology</li>
+              <li>Artificial Intelligence</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-kicker">Web Development</p>
+              <h3>Interactive Engineering Portfolio Website (This Site!)</h3>
+              <p> Built a fully responsive portfolio website from scratch using HTML, CSS, and JavaScript to present engineering projects, research work, and technical achievements through a clean and engaging user experience.</p>
+            </div>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Javascript</li>
+              <li>UI/UX Design</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="courses" class="section courses-section">
+        <div class="section-heading">
+          <p class="eyebrow">(A non exhaustive list of) coursework</p>
+          <h2>A foundation in theory and practice</h2>
+        </div>
+
+        <div class="course-grid">
+          <span>Analog and Digital Circuits</span>
+          <span>Biofluid Mechanics</span>
+          <span>Biosensors - Fundamentals and Applications</span>
+          <span>Capstone</span>
+          <span>Calculus(I-IV) and Linear Algebra</span>
+          <span>Chemistry</span>
+          <span>Computational Mechanics(Statics & Dynamics)</span>
+          <span>Computational Multiphysics</span>
+          <span>Electricity and Magnetism</span>
+          <span>Engineering Computation</span>
+          <span>Engineering Design and Graphics</span>
+          <span>Engineering Economics</span>
+          <span>Engineering Profession and Practice</span>
+          <span>Circuits with Non-Linear and Active Components</span>
+          <span>Embedded Electronics</span>
+          <span>Entrepreneurship</span>
+          <span>Fundamentals of Physical Optics</span>
+          <span>Engineering Metrology</span>
+          <span>Quantum Mechanics</span>
+          <span>Medical and Biological Physics</span>
+          <span>Modern and Applied Physics Laboratory: Photonics</span>
+          <span>Numerical Methods for Engineering</span>
+          <span>Photonic Devices</span>
+          <span>Profession and Practice</span>
+          <span>Clinical Applications of Physics in Medicine</span>
+          <span>Professional Communication and Project Management</span>
+          <span>Principles of Nuclear Engineering</span>
+          <span>Radiation and Radiation Interactions</span>
+          <span>Semiconductor Manufacturing Technology</span>
+          <span>Signals and Systems for Engineering</span>
+          <span>Space Systems Engineering</span>
+          <span>Statistical Mechanics</span>
+          <span>Structure and Properties of Materials</span>
+          <span>Sustainability</span>
+          <span>Synthesis, Applications, and Environmental Impact of Nanomaterials</span>
+          <span>Thermal Systems Design</span>
+          
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div>
+        <h2>Let's connect!</h2>
+        <p>Reach out for engineering, research, analyst, and product-focused opportunities.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/zaid-shariq/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/KHSSU" target="_blank" rel="noreferrer">Github</a>
+        <a href="mailto:zaids89342@gmail.com">Email</a>
+        <a href=".//Zaid_ Shariq_Resume - PROD.pdf">Resume</a>
+      </div>
+      <p class="copyright">Copyright 2026 Zaid Shariq. All rights reserved.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
